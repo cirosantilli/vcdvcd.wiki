@@ -1,5 +1,6 @@
 Welcome to the vcdvcd wiki!
 
+0 2026-05-15: someone is making a ArchLinux package for it: https://bbs.archlinux.org/viewtopic.php?pid=2298211
 - 2024: star from https://github.com/hermanschmit presumably https://www.linkedin.com/in/herman-schmit-3a3113/ from Google "I work in the Compiler and Architecture Research team within Google Deepmind, exploring interesting questions on the boundary of hardware, software, and AI."
 - 2024: https://github.com/cirosantilli/vcdvcd/issues/24#issuecomment-2266573383 indicates a Skyworks Solutions Inc user
 - 2021-04-21 https://zhuanlan.zhihu.com/p/366411788 https://github.com/ZihaoZhao/vcdvcd 教你如何用Python读取分析Vivado仿真波形 (How to read and analyse Vivado simulation waveforms with Python)
